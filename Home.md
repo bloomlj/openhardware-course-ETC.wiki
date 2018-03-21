@@ -8,3 +8,7 @@ Welcome to the openhardware-course-ETC wiki!
 3:[蓝牙通讯（hc-05)实验](bluetooth-test-hc-05)
 
 4:[液晶屏幕显示(lcd1602-iic)实验](display-test-lcd1602-iic)
+
+5:蓝牙温湿度计：
+将以上4个的程序连在一起，就形成了蓝牙温湿度计。
+具体程序：[蓝牙温湿度计](https://raw.githubusercontent.com/bloomlj/openhardware-course-ETC/master/sample-dht-bluetooth-weastation.ino)
