@@ -1,8 +1,8 @@
 # 一、连接电路
-dht11 - arduino uno
-Vcc - 5v
-GND - GND
-data - 5 (digital)
+dht11 - arduino uno  
+Vcc - 5v  
+GND - GND  
+data - 5 (digital)  
 
 二、下程序
 1. 打开Arduino 
