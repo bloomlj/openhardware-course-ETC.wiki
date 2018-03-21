@@ -4,3 +4,5 @@ Welcome to the openhardware-course-ETC wiki!
 1:[Arduino Getting Start/Blink 试验](http://wiki.dfrobot.com.cn/index.php/Arduino%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B)
 
 2: [温湿度传感器（DHT11）实验](DHT11-Test)
+
+3:[蓝牙通讯（hc-05)实验](bluetooth-test-hc-05)
