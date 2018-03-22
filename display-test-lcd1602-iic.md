@@ -1,7 +1,7 @@
 # 一、电路  
 lcd1602-iic   -    arduino  uno
 vcc - 5v
-gnd - 5v
+gnd - gnd
 sda - sda
 scl - scl
 
