@@ -11,7 +11,7 @@ tx - rx(digital 0)
 Serial.setup(**115200**)  ->  Serial.setup(**9600**)  
 
 # 三、查看效果  
-用手机下载APP： 蓝牙串口助手  
+用手机下载APP： [蓝牙串口助手](http://android.myapp.com/myapp/detail.htm?apkName=com.example.bluetoothassist) 
 然后手机搜索蓝牙:HC05,连接密码：1234.  
 然后打开蓝牙串口，就接收到数据了。  
 
