@@ -1,9 +1,9 @@
 # 一、电路  
-lcd1602-iic   -    arduino  uno
-vcc - 5v
-gnd - gnd
-sda - sda
-scl - scl
+lcd1602-iic   -    arduino  uno  
+vcc - 5v  
+gnd - gnd  
+sda - sda  
+scl - scl  
 
 # 二、程序  
 1. 打开Arduino
