@@ -12,3 +12,6 @@ Welcome to the openhardware-course-ETC wiki!
 5:蓝牙温湿度计：
 将以上4个的程序连在一起，就形成了蓝牙温湿度计。
 具体程序：[蓝牙温湿度计](https://raw.githubusercontent.com/bloomlj/openhardware-course-ETC/master/sample-dht-bluetooth-weastation.ino)
+
+6:增加报警功能
+当温度达到一定的温度（比如30度），就亮起一盏LED灯，提醒用户太热了。
