@@ -1,9 +1,9 @@
 Welcome to the openhardware-course-ETC wiki!
 本课程主要包括以下几个任务：
 
-[Arduino Getting Start/Blink 试验](http://wiki.dfrobot.com.cn/index.php/Arduino%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B)  
-[奏乐，无源蜂鸣器实验](Tone-Buzzer)  
-[温湿度传感器（DHT11）实验](DHT11-Test)  
-[蓝牙通讯（hc-05)实验](bluetooth-test-hc-05)
-[液晶屏幕显示(lcd1602-iic)实验](display-test-lcd1602-iic)
-[蓝牙温湿度计](bluetooth-temp-datalogger)
+1. [Arduino Getting Start/Blink 试验](http://wiki.dfrobot.com.cn/index.php/Arduino%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B)  
+1. [奏乐，无源蜂鸣器实验](Tone-Buzzer)  
+1. [温湿度传感器（DHT11）实验](DHT11-Test)  
+1. [蓝牙通讯（hc-05)实验](bluetooth-test-hc-05)
+1. [液晶屏幕显示(lcd1602-iic)实验](display-test-lcd1602-iic)
+1. [蓝牙温湿度计](bluetooth-temp-datalogger)
