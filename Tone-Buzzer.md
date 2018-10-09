@@ -6,7 +6,7 @@
 
 # 二、程序  
 打开  
-文件——示例——toneMelody
+文件——示例——02.Digital——toneMelody
 
 # 三、查看效果  
 上电后，蜂鸣器发出乐曲。  
