@@ -1,4 +1,6 @@
 参考：https://www.arduino.cc/en/Tutorial/Sweep
+SG90舵机原理：http://blog.sina.com.cn/s/blog_adfd22480101nw83.html  
+
 # 一、电路  
 SG90舵机  -  arduino uno  
 VCC（红色）  -  5V  
