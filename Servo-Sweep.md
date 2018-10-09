@@ -2,8 +2,8 @@
 # 一、电路  
 SG90舵机  -  arduino uno  
 VCC（红色）  -  5V  
-GND（棕色）  -   GND 
-pulse(橙色） -   9 （PWM）
+GND（棕色）  -   GND   
+pulse(橙色） -   9 （PWM）  
 
 # 二、程序    
 文件——示例——Servo——Sweep
