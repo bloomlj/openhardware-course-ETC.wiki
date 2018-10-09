@@ -1,5 +1,4 @@
-Welcome to the openhardware-course-ETC wiki!
-本课程主要包括以下几个任务：
+欢迎学习开源硬件编程课程，本课程主要包括以下几个任务：
 
 1. [Arduino Getting Start/Blink 试验](http://wiki.dfrobot.com.cn/index.php/Arduino%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B)  
 1. [奏乐，无源蜂鸣器实验](Tone-Buzzer)  
