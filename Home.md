@@ -8,3 +8,4 @@ Welcome to the openhardware-course-ETC wiki!
 1. [蓝牙通讯（hc-05)实验](bluetooth-test-hc-05)
 1. [液晶屏幕显示(lcd1602-iic)实验](display-test-lcd1602-iic)
 1. [蓝牙温湿度计](bluetooth-temp-datalogger)
+1. [运动，舵机实验](Servo-Sweep)  
