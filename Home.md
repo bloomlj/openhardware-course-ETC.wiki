@@ -7,5 +7,3 @@ Welcome to the openhardware-course-ETC wiki!
 [蓝牙通讯（hc-05)实验](bluetooth-test-hc-05)
 [液晶屏幕显示(lcd1602-iic)实验](display-test-lcd1602-iic)
 [蓝牙温湿度计](bluetooth-temp-datalogger)
-6:增加报警功能
-当温度达到一定的温度（比如30度），就亮起一盏LED灯，提醒用户太热了。
