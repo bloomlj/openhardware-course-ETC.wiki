@@ -1,17 +1,16 @@
 参考：https://www.arduino.cc/en/Tutorial/Sweep
 # 一、电路  
-舵机  -  arduino uno  
-VCC（棕色）  -  GND  
-GND（）    -   8 
+9g舵机  -  arduino uno  
+VCC（棕色）  -  5V  
+GND（黄色）  -   GND
+pulse(脉冲） -   9 （PWM）
 
-# 二、程序  
-打开  
-文件——示例——toneMelody
+# 二、程序    
+文件——示例——Servo——Sweep
 
 # 三、查看效果  
-上电后，蜂鸣器发出乐曲。  
+舵机180度摆动
 
 # 四、问题：
-例程只播放一遍，如何改成循环播放呢？  
-如何修改曲子呢？  
+舵机的脉冲接口除了端口9，还可以使用哪些端口？  
 
