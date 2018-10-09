@@ -2,8 +2,8 @@
 # 一、电路  
 9g舵机  -  arduino uno  
 VCC（棕色）  -  5V  
-GND（黄色）  -   GND
-pulse(脉冲） -   9 （PWM）
+GND（黄色）  -   GND 
+pulse(红色） -   9 （PWM）
 
 # 二、程序    
 文件——示例——Servo——Sweep
