@@ -1,5 +1,5 @@
 # 一、连接电路
-dht11 - arduino uno  
+dht22 - arduino uno  
 Vcc - 5v  
 GND - GND  
 data - 5 (digital)  
