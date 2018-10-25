@@ -1,5 +1,5 @@
 # 一、连接电路
-| dht22         | arduino uno|
+| dht22(AM2302) | arduino uno|
 | ------------- |-----------:|
 | Vcc           | 5v         |
 | GND           | GND        |
