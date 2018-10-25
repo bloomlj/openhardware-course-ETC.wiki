@@ -1,9 +1,10 @@
 # 一、电路  
-hc-05  -  arduino uno  
-5v - 5v  
-gnd -gnd  
-rx - tx(digital 1)  
-tx - rx(digital 0)  
+| hc-05         | arduino uno  |
+| ------------- |-------------:|
+| 5v            | 5v           |
+| GND           | GND          |
+| rx            | tx(digital 1)|
+| tx            | rx(digital 0)|
 
 # 二、程序  
 无  
