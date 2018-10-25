@@ -1,8 +1,10 @@
 参考：https://www.arduino.cc/en/Tutorial/ToneMelody
 # 一、电路  
-无源蜂鸣器（Buzzer）  -  arduino uno  
--(负极）     -  GND  
-+(正极）    -   8 
+| 无源蜂鸣器（Buzzer） | arduino uno|
+| -------------------|-----------:|
+| -(负极）            | GND        |
+| +(正极）            | 8          |
+
 
 # 二、程序  
 打开  
