@@ -1,8 +1,9 @@
 # 一、连接电路
-dht22 - arduino uno  
-Vcc   - 5v  
-GND   - GND  
-OUT   - 5 (digital)  
+| dht22         | arduino uno|
+| ------------- |-----------:|
+| Vcc           | 5v         |
+| GND           | GND        |
+| OUT           | 5 (digital)|
 
 # 二、下程序
 1. 打开Arduino 
