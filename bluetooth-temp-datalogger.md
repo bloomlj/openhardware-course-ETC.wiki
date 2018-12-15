@@ -2,7 +2,7 @@
 
 具体程序：
 1. [DHT11蓝牙温湿度计](https://raw.githubusercontent.com/bloomlj/openhardware-course-ETC/master/sample-dht-bluetooth-weastation.ino)
-1. [DHT22蓝牙温湿度计](https:)
+1. [DHT22蓝牙温湿度计](https://github.com/bloomlj/openhardware-course-ETC/blob/master/tempture_datalogger_DHT22.ino)
 
 
 # 扩展
