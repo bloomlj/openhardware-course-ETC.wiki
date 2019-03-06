@@ -10,3 +10,5 @@
 1. [运动，舵机实验](Servo-Sweep)  
 1. [超声波](SR04)  
 1. [RGB LED](RGBLED)  
+1. [综合:使用电位器控制舵机](Servo-Control)  
+1. [直流减速电机](Motor-TT)  
