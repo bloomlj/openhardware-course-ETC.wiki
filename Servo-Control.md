@@ -1,7 +1,7 @@
 #功能
 使用电位器控制舵机
 #程序
-参考:帮助文档中的 Reference/ServoWrite.html
+参考:帮助文档中的 Reference/ServoWrite.html  
 
 `#include <Servo.h> ` 
 `Servo myservo;`  
@@ -9,8 +9,6 @@
 `int sensorValue = 0;  // variable to store the value coming from the sensor`  
  
 `void setup() {`  
-  `// declare the ledPin as an OUTPUT:`  
-  `pinMode(ledPin, OUTPUT);`  
   `myservo.attach(9);`  
 `}`  
 
